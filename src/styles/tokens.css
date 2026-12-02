@@ -1,0 +1,154 @@
+:root {
+  /* Typography - ONE family for the whole site (Inter). Monospace strictly inside camera/telemetry overlays. */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type Scale */
+  --font-size-h1: clamp(40px, 4.2vw, 64px);
+  --line-height-h1: 1.05;
+  --letter-spacing-h1: -0.03em;
+
+  --font-size-h2: clamp(30px, 3vw, 44px);
+  --line-height-h2: 1.15;
+  --letter-spacing-h2: -0.025em;
+
+  --font-size-h3: 20px;
+  --line-height-h3: 1.3;
+  --letter-spacing-h3: -0.015em;
+
+  --font-size-body: 17px;
+  --line-height-body: 1.6;
+
+  --font-size-small: 13px;
+  --line-height-small: 1.4;
+
+  --font-size-eyebrow: 12px;
+  --letter-spacing-eyebrow: 0.06em;
+
+  /* 8px Spacing Scale */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+
+  /* Standard Section Vertical Spacing */
+  --section-padding-y: 96px;
+
+  /* Layout Container */
+  --container-max: 1440px;
+  --container-padding-x: clamp(20px, 4vw, 64px);
+
+  /* Radius Tokens */
+  --radius-sm: 8px;
+  --radius-card: 16px;
+  --radius-media: 24px;
+  --radius-pill: 999px;
+
+  /* Button Dimensions */
+  --btn-height: 48px;
+
+  /* Palette - Precision Light (Enterprise SaaS) */
+  --bg-canvas: #f6f8fb;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eef2f8;
+  --bg-muted: #e4ebf5;
+  --bg-code: #0b1528;
+  --bg-dark-band: #0c182c;
+  --bg-dark-elevated: #13233a;
+  --bg-navy-topbar: #091224;
+
+  --ink-primary: #0f172a;
+  --ink-body: #334155;
+  --ink-muted: #64748b;
+  --ink-subtle: #8b9ab0;
+  --ink-on-dark: #f8fafc;
+  --ink-on-dark-muted: #cbd5e1;
+
+  --border-hairline: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --border-dark: rgba(255, 255, 255, 0.14);
+
+  /* Brand Blue - Precision Royal Blue */
+  --accent: #245fe9;
+  --accent-hover: #1b4ec0;
+  --accent-tint: #edf3ff;
+  --accent-highlight: #d8e6ff;
+  --accent-on-dark: #386cf0;
+
+  /* Mandi & Agro Identity Accents */
+  --mandi-green: #00523e;
+  --mandi-green-hover: #003b30;
+  --wheat-gold: #b68e3a;
+  --wheat-gold-subtle: #fcf9f2;
+
+  --navy-accent: #13233a;
+  --navy-accent-hover: #0a1626;
+
+  /* Camera UI Overlays */
+  --ui-bag: #10b981;
+  --ui-person: #245fe9;
+  --ui-vehicle: #3b82f6;
+  --ui-alert-bg: #eff6ff;
+  --ui-alert-border: #245fe9;
+  --ui-danger: #ef4444;
+
+  /* Soft, Uniform Shadows */
+  --shadow-subtle: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-card-hover: 0 12px 28px -4px rgba(15, 23, 42, 0.12), 0 4px 10px rgba(15, 23, 42, 0.04);
+  --shadow-float: 0 20px 48px rgba(7, 18, 36, 0.32);
+  --shadow-btn-hover: 0 4px 14px rgba(36, 95, 233, 0.32);
+
+  /* Animation Timings */
+  --theme-reveal-duration: 800ms;
+  --theme-reveal-easing: cubic-bezier(0.22, 1, 0.36, 1);
+  --theme-icon-duration: 400ms;
+  --theme-fallback-duration: 500ms;
+  --theme-reduced-duration: 150ms;
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --container-max: 1600px;
+  }
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #060c18;
+  --bg-surface: #0a1426;
+  --bg-subtle: #0f1c34;
+  --bg-muted: #152646;
+  --bg-code: #040810;
+  --bg-dark-band: #040a16;
+  --bg-dark-elevated: #0b1830;
+  --bg-navy-topbar: #02060e;
+
+  --ink-primary: #f8fafc;
+  --ink-body: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ink-subtle: #64748b;
+  --ink-on-dark: #f8fafc;
+  --ink-on-dark-muted: #cbd5e1;
+
+  --border-hairline: #182847;
+  --border-strong: #243a64;
+  --border-dark: rgba(148, 163, 184, 0.18);
+
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-tint: rgba(36, 95, 233, 0.16);
+  --accent-highlight: rgba(36, 95, 233, 0.35);
+  --accent-on-dark: #60a5fa;
+
+  --ui-alert-bg: #0c182c;
+  --ui-alert-border: #3b82f6;
+
+  --shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-card-hover: 0 16px 36px rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-float: 0 20px 48px rgba(0, 0, 0, 0.65);
+  --shadow-btn-hover: 0 4px 16px rgba(59, 130, 246, 0.4);
+}

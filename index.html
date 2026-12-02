@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CargoProof: Automated Dispatch, Inventory & Gate Verification for Warehouses</title>
+    <meta
+      name="description"
+      content="CargoProof turns warehouse camera feeds into accurate gunny-bag counts, vehicle gate approvals, and audit-ready dispatch records—eliminating stock shrinkage and loading disputes."
+    />
+    <meta property="og:title" content="CargoProof: Automated Dispatch & Stock Verification" />
+    <meta
+      property="og:description"
+      content="Track gunny-bag inward/outward counts, verify gate vehicles, and audit truck loads on-site with zero monthly cloud fees."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CargoProof" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 48'%3E%3Cg transform='translate(5 7.4) skewY(-8)'%3E%3Crect width='34' height='38' rx='9' fill='%23386cf0'/%3E%3Crect x='9.5' y='10.5' width='15' height='17' rx='2' fill='none' stroke='white' stroke-width='2'/%3E%3Crect x='15.5' y='16.5' width='12' height='14' rx='2' fill='none' stroke='%23a6c0ff' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var theme = 'light';
+        try {
+          var saved = window.localStorage.getItem('cargoproof-theme');
+          if (saved === 'light' || saved === 'dark') {
+            theme = saved;
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            theme = 'dark';
+          }
+        } catch (e) {
+          if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            theme = 'dark';
+          }
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
