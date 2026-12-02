@@ -57,10 +57,6 @@ export function Navbar({ theme, onToggleTheme, onOpenPilot, onNavigateHome }) {
             {link.label}
           </a>
         ))}
-        <div className="mobile-theme-row">
-          <span>Appearance</span>
-          <ThemeToggle theme={theme} onToggle={onToggleTheme} />
-        </div>
         <button
           type="button"
           className="btn btn-accent btn-pill"
